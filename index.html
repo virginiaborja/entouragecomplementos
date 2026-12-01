@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entourage Complementos</title>
+    <meta name="description" content="Entourage Complementos — joias e semijoias desde 1992 em Belo Horizonte. Catálogo de brincos, colares, pulseiras e anéis.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/logo.webp" alt="Logo Entourage">
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Entourage</h1>
+    <h1>Complementos</h1>
+    <br>
+    <h2>Joias e Semijoias</h2>
+    <br>
+    <a href="#produtos">Ver Produtos</a>
+</section>
+
+<section class="section" id="produtos">
+    <h2>Mais Vendidos</h2>
+    <div class="produtos">
+        <div class="product-card">
+            <img src="images/brinco.webp" alt="Brinco">
+            <h3>Brincos</h3>
+            <a href="brincos.html">Ver mais</a>
+        </div>
+        <div class="product-card">
+            <img src="images/colar.webp" alt="Colar">
+            <h3>Colares</h3>
+            <a href="colares.html">Ver mais</a>
+        </div>
+        <div class="product-card">
+            <img src="images/pulseira.webp" alt="Pulseira">
+            <h3>Pulseiras</h3>
+            <a href="pulseiras.html">Ver mais</a>
+        </div>
+        <div class="product-card">
+            <img src="images/anel.webp" alt="Anel">
+            <h3>Anéis</h3>
+            <a href="aneis.html">Ver mais</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="sobre">
+    <h2>Sobre Nós</h2>
+    <div class="sobre">
+        <p>Na Entourage Complementos, desde 1992, criamos joias e semijoias que refletem sua essência. Puras, elegantes e atemporais!</p>
+
+        <div class="info-box">
+            <h3>Informações</h3>
+            <p>🕒 <b>Horário:</b> Segunda a sexta das 10:00 às 19:00</p>
+            <p>Sábado das 10:00 às 13:00</p>
+	<br>
+            <p>📍 <b>Endereço:</b> Av. Prudente de Morais, 287, Sala 1308</p>
+            <p>Santo Antônio, Belo Horizonte, MG - CEP: 30350-093</p>
+            <p><a href="https://maps.app.goo.gl/SM9Hx4ju3k7wfQt57" target="_blank">Ver no Google Maps</a></p>
+	<br>
+            <p>🚗 Estacionamento próprio</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contato">
+    <h2>Contato</h2>
+    <div class="contact">
+        <p><i class="fas fa-phone"></i> <b>Telefone:</b> (31) 3296-2226 | (31) 3296-2227</p>
+        <p><i class="fas fa-envelope"></i> <b>Email:</b> 
+            <a href="mailto:entourage@task.com.br">entourage@task.com.br</a></p>
+        <p><i class="fab fa-instagram"></i> <b>Instagram:</b> <a href="https://www.instagram.com/entouragecomplementos/" target="_blank">entouragecomplementos</a></p>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Entourage Complementos. Todos os direitos reservados. Desenvolvido por: <a href="https://virginiaborja.github.io/webdeveloper/index-pt.html">Virginia Borja</a>
+</footer>
+
+<script>
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav');
+
+    toggle.addEventListener('click', () => {
+        nav.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
